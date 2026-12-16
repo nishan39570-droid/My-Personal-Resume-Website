@@ -1,0 +1,420 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nisha MB | Resume and Bio-data</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f0f5fa;
+            color: #263445;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 6px #ccc;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav button {
+            background: #123b66;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        nav button:hover,
+        nav button.active {
+            background: #2878b5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #d2dce6;
+        }
+
+        h2 {
+            color: #123b66;
+            border-bottom: 2px solid #2878b5;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            color: #2878b5;
+            margin-top: 18px;
+        }
+
+        h4 {
+            color: #123b66;
+            margin-top: 12px;
+        }
+
+        p, li {
+            margin: 8px 0;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .profile h3 {
+            font-size: 25px;
+        }
+
+        .page {
+            display: none;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #b8c9d9;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background: #e3effa;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 11px;
+            margin: 8px 0 15px;
+            border: 1px solid #b8c9d9;
+            border-radius: 5px;
+        }
+
+        .submit-btn, .print-btn {
+            background: #123b66;
+            color: white;
+            padding: 11px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover, .print-btn:hover {
+            background: #2878b5;
+        }
+
+        #formResult {
+            color: #123b66;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #123b66;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 15px;
+                padding: 20px;
+            }
+
+            nav button {
+                padding: 8px 12px;
+            }
+
+            table {
+                font-size: 13px;
+            }
+        }
+
+        @media print {
+            nav, footer, .print-btn, .submit-btn, #contact {
+                display: none !important;
+            }
+
+            .container {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <button type="button" class="active" onclick="showPage('home', this)">Home</button>
+    <button type="button" onclick="showPage('resume', this)">Resume</button>
+    <button type="button" onclick="showPage('biodata', this)">Bio-data</button>
+    <button type="button" onclick="showPage('contact', this)">Contact</button>
+</nav>
+
+<!-- HOME PAGE -->
+<section id="home" class="container page">
+
+    <div class="profile">
+        <h2>Hello, I am</h2>
+        <h3>Nisha MB</h3>
+        <p>B.E. Computer Science, 3rd Year</p>
+    </div>
+
+    <h2>About Me</h2>
+
+    <p>
+        I am a passionate Computer Science Engineering student.
+        I enjoy learning new skills, working on projects, solving
+        problems, and continuously improving my technical knowledge.
+    </p>
+
+</section>
+
+<!-- RESUME PAGE -->
+<section id="resume" class="container page">
+
+    <h2>My Resume</h2>
+
+    <h3>Personal Profile</h3>
+
+    <p><b>Name:</b> Nisha MB</p>
+    <p><b>Course:</b> Bachelor of Engineering (B.E.)</p>
+    <p><b>College:</b> SHRI MADHWA VADIRAJA INSTITUTE OF TECHNOLOGY AND MANAGEMENT</p>
+
+    <h3>Career Objective</h3>
+
+    <p>
+        To obtain a challenging opportunity in the field of Computer
+        Science Engineering where I can apply my technical knowledge,
+        enhance my programming skills, learn emerging technologies,
+        and contribute to the growth of an organization through
+        dedication, creativity, and continuous learning.
+    </p>
+
+    <h3>Educational Qualification</h3>
+
+    <table>
+        <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+        </tr>
+        <tr>
+            <td>B.E.</td>
+            <td>SHRI MADHWA VADIRAJA INSTITUTE OF TECHNOLOGY AND MANAGEMENT</td>
+        </tr>
+        <tr>
+            <td>PUC</td>
+            <td>SHRI BHUVANENDRA COLLEGE</td>
+        </tr>
+    </table>
+
+    <h3>Technical Skills</h3>
+
+    <ul>
+        <li>HTML and CSS</li>
+        <li>Basic JavaScript</li>
+        <li>Python Programming</li>
+        <li>SQL Basics</li>
+    </ul>
+
+    <h3>Academic Projects</h3>
+
+<h4 style="font-weight: normal;">Bank Management System</h4>
+
+<h4 style="font-weight: normal;">Event Planner and QR Attendance Management System</h4>
+
+    
+    <h3>Strengths</h3>
+
+    <ul>
+        <li>Quick Learning</li>
+        <li>Teamwork</li>
+        <li>Problem Solving</li>
+        <li>Time Management</li>
+    </ul>
+
+    <button type="button" class="print-btn" onclick="window.print()">
+        Print Resume
+    </button>
+
+</section>
+
+<!-- BIO-DATA PAGE -->
+<section id="biodata" class="container page">
+
+    <h2>My Bio-data</h2>
+
+    <table>
+        <tr>
+            <th>Particulars</th>
+            <th>Details</th>
+        </tr>
+
+        <tr>
+            <td>Name</td>
+            <td>Nisha MB</td>
+        </tr>
+
+        <tr>
+            <td>Date of Birth</td>
+            <td>17/08/2006</td>
+        </tr>
+
+        <tr>
+            <td>Gender</td>
+            <td>Female</td>
+        </tr>
+
+        <tr>
+            <td>Nationality</td>
+            <td>Indian</td>
+        </tr>
+
+        <tr>
+            <td>Course</td>
+            <td>Bachelor of Engineering</td>
+        </tr>
+
+        <tr>
+            <td>College</td>
+            <td>SHRI MADHWA VADIRAJA INSTITUTE OF TECHNOLOGY AND MANAGEMENT</td>
+        </tr>
+
+        <tr>
+            <td>Languages Known</td>
+            <td>English, Kannada</td>
+        </tr>
+
+        <tr>
+            <td>Address</td>
+            <td>Chikkamagaluru, Karnataka</td>
+        </tr>
+    </table>
+
+    <button type="button" class="print-btn" onclick="window.print()">
+        Print Bio-data
+    </button>
+
+</section>
+
+<!-- CONTACT PAGE -->
+<section id="contact" class="container page">
+
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+
+        <button type="submit" class="submit-btn">Submit</button>
+
+    </form>
+
+    <p id="formResult"></p>
+
+</section>
+
+
+<!-- JAVASCRIPT AND JQUERY -->
+<script>
+
+    // Function to switch between pages
+    function showPage(pageName, button) {
+
+        // Hide all sections
+        $(".page").hide();
+
+        // Show selected section
+        $("#" + pageName).show();
+
+        // Update active navigation button
+        $("nav button").removeClass("active");
+        $(button).addClass("active");
+    }
+
+    $(document).ready(function() {
+
+        // Display Home page when website opens
+        $(".page").hide();
+        $("#home").show();
+
+        // Contact form validation
+        $("#contactForm").submit(function(event) {
+
+            event.preventDefault();
+
+            let name = $("#name").val().trim();
+            let email = $("#email").val().trim();
+            let message = $("#message").val().trim();
+
+            if (name === "" || email === "" || message === "") {
+
+                $("#formResult").text("Please fill all required fields.");
+
+            } else {
+
+                $("#formResult").text(
+                    "Thank you, " + name + "! Your form has been validated."
+                );
+
+                $("#contactForm")[0].reset();
+            }
+
+        });
+
+    });
+
+</script>
+
+</body>
+</html>
+```
